@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local-only working files (never committed)
+infographic/source/_copy_review_log.md
+infographic/source/_content_lock.md
+infographic/source/*.local.html
+.archive/
+
+# Generated outputs (regenerable from code/meta.py)
+code/meta_output/

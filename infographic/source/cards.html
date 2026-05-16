@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>chatgpt-paper-forensics — carousel cards</title>
+  <link rel="stylesheet" href="cards.css">
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- CARD 1 — Article quote + RETRACTED stamp + WHITE HOUSE + dark HOOK block -->
+  <!-- ============================================================ -->
+  <section class="card card-with-dark-tail" id="card-1">
+    <div style="position: relative;">
+      <!-- RETRACTED stamp (double-border, weathered) -->
+      <div class="retracted-stamp" aria-hidden="true">
+        <div class="stamp-inner">
+          RETRACTED
+          <span class="stamp-date">&middot; APRIL 2026 &middot;</span>
+        </div>
+      </div>
+
+      <!-- Decorative pull-quote marks (background) -->
+      <span class="pull-quote-open" aria-hidden="true">&ldquo;</span>
+      <h1 class="punchline">
+        ChatGPT<br>
+        makes students<br>
+        better<br>
+        learners.
+      </h1>
+      <span class="pull-quote-close" aria-hidden="true">&rdquo;</span>
+
+      <!-- The hook, paired with the title -->
+      <p class="top-hook">
+        <span class="top-hook-strike">Retracted.</span>
+        <span class="top-hook-q">Why?<svg class="top-hook-underline" viewBox="0 0 180 22" aria-hidden="true"><path d="M5 16 Q 50 4, 90 12 T 175 10" fill="none" stroke="#D7263D" stroke-width="5" stroke-linecap="round"/></svg></span>
+      </p>
+
+      <p class="attribution">— Wang &amp; Fan (2025), <em>Humanities &amp; Social Sciences Communications</em>.</p>
+
+      <div class="white-house-pill">
+        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+          <circle cx="10" cy="10" r="9" fill="#0B3D91"/>
+          <path d="M5 12 L5 8 L7 8 L7 7 L13 7 L13 8 L15 8 L15 12 Z" fill="#fff"/>
+          <rect x="9" y="5" width="2" height="3" fill="#fff"/>
+        </svg>
+        Cited at the <strong>2025 White House AI Education Summit</strong>
+      </div>
+    </div>
+
+    <div class="hook-block-dark">
+      <p class="dark-kicker-top">Here&rsquo;s why &mdash;</p>
+      <p class="why-sub-large">The paper&rsquo;s own numbers don&rsquo;t agree with themselves.</p>
+
+      <div class="publisher-callout">
+        <p class="publisher-callout-lead">The publisher missed it for</p>
+        <p class="publisher-callout-months"><span class="months-big">16</span><span class="months-word">months.</span></p>
+        <p class="publisher-callout-dates">Submitted December 2024  &middot;  Retracted April 2026</p>
+      </div>
+
+      <p class="how-tail"><span class="how-tail-lead">I caught it in 60 minutes.</span> <span class="how-word">How?</span></p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- CARD 2 — Five errors, ranked by impact, big chips, severity badges -->
+  <!-- ============================================================ -->
+  <section class="card" id="card-2">
+    <div>
+      <p class="kicker">What the audit found</p>
+      <h2 style="margin-top: 8px;">Five errors.<br>Ranked by impact.</h2>
+
+      <div class="findings-grid">
+
+        <!-- RANK 1: Sign reversal -->
+        <div class="finding-tile ranked">
+          <div class="rank-badge"><span class="rank-hash">#</span>1</div>
+          <div class="chip-bar sign">Sign reversal</div>
+          <div class="tile-body">
+            <div class="tile-statline"><span class="tile-num-inline sign-c">3</span> <span class="tile-statlab">effects flipped</span></div>
+            <p class="tile-detail">Primary papers state ChatGPT <em>reduced</em> the outcome. Coded as positive.</p>
+            <p class="tile-impact"><span class="impact-tag">Impact</span> Flips the higher-order-thinking conclusion. CI now crosses zero.</p>
+          </div>
+        </div>
+
+        <!-- RANK 2: Sample inflation -->
+        <div class="finding-tile ranked">
+          <div class="rank-badge"><span class="rank-hash">#</span>2</div>
+          <div class="chip-bar sample">Sample inflation</div>
+          <div class="tile-body">
+            <div class="tile-statline"><span class="tile-num-inline sample-c">3</span> <span class="tile-statlab">studies inflated</span></div>
+            <p class="tile-detail">An&nbsp;<strong>+267%</strong>&nbsp;&middot; Hu&nbsp;+93% &middot; Liao&nbsp;+18%</p>
+            <p class="tile-impact"><span class="impact-tag">Impact</span> Largest single weight error. Inflated N inflates the pooled effect.</p>
+          </div>
+        </div>
+
+        <!-- RANK 3: Arithmetic -->
+        <div class="finding-tile ranked">
+          <div class="rank-badge"><span class="rank-hash">#</span>3</div>
+          <div class="chip-bar arith">Arithmetic</div>
+          <div class="tile-body">
+            <div class="tile-statline"><span class="tile-num-inline arith-c">2</span> <span class="tile-statlab">missing rows</span></div>
+            <p class="tile-detail">Table&nbsp;4 claims 44 effects. Table&nbsp;3 contains 42. Same paper.</p>
+            <p class="tile-impact"><span class="impact-tag">Impact</span> The headline pool cannot be reproduced from the paper&rsquo;s own data.</p>
+          </div>
+        </div>
+
+        <!-- RANK 4: Duplicate -->
+        <div class="finding-tile ranked">
+          <div class="rank-badge"><span class="rank-hash">#</span>4</div>
+          <div class="chip-bar dup">Duplicate</div>
+          <div class="tile-body">
+            <div class="tile-statline"><span class="tile-num-inline dup-c">1</span> <span class="tile-statlab">study counted twice</span></div>
+            <p class="tile-detail">Preprint and published version of the same study &mdash; both included with opposite-signed effects.</p>
+            <p class="tile-impact"><span class="impact-tag">Impact</span> Same study double-weighted; opposite signs cancel inconsistently.</p>
+          </div>
+        </div>
+
+        <!-- RANK 5: Comparator -->
+        <div class="finding-tile ranked">
+          <div class="rank-badge"><span class="rank-hash">#</span>5</div>
+          <div class="chip-bar comp">Comparator</div>
+          <div class="tile-body">
+            <div class="tile-statline"><span class="tile-num-inline comp-c">1</span> <span class="tile-statlab">wrong contrast</span></div>
+            <p class="tile-detail">Tests ChatGPT vs <em>another AI</em>, not vs a no-AI control.</p>
+            <p class="tile-impact"><span class="impact-tag">Impact</span> Pooled into a research question it doesn&rsquo;t actually answer.</p>
+          </div>
+        </div>
+
+        <!-- Summary tile -->
+        <div class="finding-tile tile-summary">
+          <div class="summary-stats">
+            <div class="summary-stat"><span class="summary-stat-num">6</span><span class="summary-stat-lab">primary studies<br>affected</span></div>
+            <div class="summary-stat"><span class="summary-stat-num">8</span><span class="summary-stat-lab">effect-size rows<br>to correct</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <p class="footer">All five flagged Critical or Major in the audit ledger. Full per-finding evidence: <em>see page 4</em>.</p>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- CARD 3 — Forest plot + corrected headline + punch -->
+  <!-- ============================================================ -->
+  <section class="card" id="card-3">
+    <div>
+      <p class="kicker">What changes after honest correction</p>
+      <h2 style="margin-top: 8px;">One conclusion flips.<br>Two shrink.</h2>
+
+      <div id="chart-host" style="margin-top: 24px;">
+        <svg viewBox="0 0 920 540" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: auto;">
+          <defs>
+            <style>
+              .axis-tick { font-family: "Inter Tight", system-ui, sans-serif; font-size: 16px; fill: #5C5C5C; }
+              .row-label { font-family: "Inter Tight", system-ui, sans-serif; font-size: 19px; font-weight: 600; fill: #1A1A1A; }
+              .est-label { font-family: "Inter Tight", system-ui, sans-serif; font-size: 17px; fill: #1A1A1A; }
+              .wf-est  { stroke: #999999; stroke-width: 4; stroke-linecap: round; }
+              .wf-dot  { fill: #999999; }
+              .v5-est  { stroke: #D7263D; stroke-width: 4; stroke-linecap: round; }
+              .v5-dot  { fill: #D7263D; }
+              .v5-est-hot { stroke: #D7263D; stroke-width: 7; stroke-linecap: round; }
+              .v5-dot-hot { fill: #D7263D; }
+              .null-line { stroke: #B5B5B5; stroke-dasharray: 6 6; stroke-width: 1.5; }
+              .annot { font-family: "Inter Tight", system-ui, sans-serif; font-size: 18px; font-weight: 600; fill: #D7263D; }
+              .halo { fill: #E9C46A; opacity: 0.22; }
+            </style>
+          </defs>
+
+          <!-- Halo behind HoT V5' row -->
+          <rect class="halo" x="40" y="320" width="780" height="60" rx="8" />
+
+          <!-- Null line at g = 0 (svg-x = 315) -->
+          <line class="null-line" x1="315" y1="50" x2="315" y2="490" />
+          <text class="axis-tick" x="315" y="515" text-anchor="middle">0</text>
+
+          <text class="axis-tick" x="127" y="515" text-anchor="middle">&#8722;0.4</text>
+          <text class="axis-tick" x="504" y="515" text-anchor="middle">+0.4</text>
+          <text class="axis-tick" x="692" y="515" text-anchor="middle">+0.8</text>
+          <text class="axis-tick" x="880" y="515" text-anchor="middle">+1.2</text>
+          <text class="axis-tick" x="475" y="538" text-anchor="middle" font-style="italic">Hedges&#39; g (pooled effect size)</text>
+
+          <!-- ROW 1: Learning performance -->
+          <text class="row-label" x="20" y="95">Learning</text>
+          <text class="row-label" x="20" y="116">performance</text>
+          <line class="wf-est" x1="636" y1="100" x2="810" y2="100" />
+          <circle class="wf-dot" cx="724" cy="100" r="6" />
+          <text class="est-label" x="820" y="105">W&amp;F&nbsp;&nbsp;+0.867</text>
+          <line class="v5-est" x1="577" y1="138" x2="768" y2="138" />
+          <circle class="v5-dot" cx="673" cy="138" r="6" />
+          <text class="est-label" x="820" y="143" fill="#D7263D" font-weight="600">After&nbsp;&nbsp;+0.759</text>
+
+          <!-- ROW 2: Learning perception -->
+          <text class="row-label" x="20" y="205">Learning</text>
+          <text class="row-label" x="20" y="226">perception</text>
+          <line class="wf-est" x1="450" y1="210" x2="609" y2="210" />
+          <circle class="wf-dot" cx="530" cy="210" r="6" />
+          <text class="est-label" x="619" y="215">W&amp;F&nbsp;&nbsp;+0.456</text>
+          <line class="v5-est" x1="400" y1="248" x2="594" y2="248" />
+          <circle class="v5-dot" cx="497" cy="248" r="6" />
+          <text class="est-label" x="604" y="253" fill="#D7263D" font-weight="600">After&nbsp;&nbsp;+0.386</text>
+
+          <!-- ROW 3: Higher-order thinking — EMPHASISED -->
+          <text class="row-label" x="20" y="320" font-size="20" font-weight="700">Higher-order</text>
+          <text class="row-label" x="20" y="343" font-size="20" font-weight="700">thinking</text>
+          <line class="wf-est" x1="435" y1="325" x2="621" y2="325" />
+          <circle class="wf-dot" cx="530" cy="325" r="6" />
+          <text class="est-label" x="631" y="330">W&amp;F&nbsp;&nbsp;+0.457</text>
+          <line class="v5-est-hot" x1="305" y1="368" x2="616" y2="368" />
+          <circle class="v5-dot-hot" cx="461" cy="368" r="9" />
+          <text class="est-label" x="626" y="373" fill="#D7263D" font-weight="700">After&nbsp;&nbsp;+0.309</text>
+
+          <!-- Annotation: CI crosses zero -->
+          <line stroke="#D7263D" stroke-width="1.5" x1="305" y1="368" x2="220" y2="430" />
+          <circle fill="#D7263D" cx="305" cy="368" r="3" />
+          <text class="annot" x="35" y="445">CI now crosses zero</text>
+          <text class="annot" x="35" y="468" font-weight="500" font-size="16">lower bound: &#8722;0.021</text>
+
+        </svg>
+      </div>
+
+      <div class="hot-takeaway">
+        <span class="hot-takeaway-kicker">In plain English &mdash;</span>
+        <p class="hot-takeaway-big">No reliable evidence that ChatGPT improves higher-order thinking.</p>
+        <p class="hot-takeaway-detail">Corrected: g = +0.309, 95% CI [&#8722;0.021, +0.640]. The interval now includes zero. The retracted paper claimed +0.457 with a confidence interval that didn&rsquo;t.</p>
+      </div>
+      <div class="assumption-note">
+        <p class="assumption-head"><strong>Same corpus. Conservative subset.</strong></p>
+        <div class="flow-chain">
+          <div class="flow-node">
+            <div class="flow-num">51</div>
+            <div class="flow-cap">declared by W&amp;F</div>
+          </div>
+          <div class="flow-arrow">
+            <div class="flow-arr">&minus;9</div>
+            <div class="flow-arr-cap">no matching reference<br>or duplicate row*</div>
+          </div>
+          <div class="flow-node">
+            <div class="flow-num">42</div>
+            <div class="flow-cap">PDFs acquired</div>
+          </div>
+          <div class="flow-arrow">
+            <div class="flow-arr">&minus;2</div>
+            <div class="flow-arr-cap">documented design<br>mismatch&dagger;</div>
+          </div>
+          <div class="flow-node flow-final">
+            <div class="flow-num">40</div>
+            <div class="flow-cap">in corrected pool</div>
+          </div>
+        </div>
+        <p class="assumption-foot">*9 of the 51 MOESM5 rows had no matching bibliography entry or duplicated another row &mdash; unauditable, not a judgment call.&nbsp;&nbsp;&dagger;1 tested ChatGPT vs another AI (not no-AI); 1 measured feedback features rather than learning outcomes.</p>
+      </div>
+    </div>
+    <h3 style="color: var(--critical);">60 minutes. The publisher took 16 months.</h3>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- CARD 4 — CTA (Comment EDUCATE; LinkedIn prominent; no GitHub) -->
+  <!-- ============================================================ -->
+  <section class="card dark" id="card-4">
+    <div>
+      <p class="kicker dark-kicker">The through-line from page 1</p>
+      <h1 style="margin-top: 32px; color: #FAF9F6;">
+        How did I find out<br>in 60 minutes?
+      </h1>
+
+      <div class="cta-action">
+        <p class="cta-action-label">Comment</p>
+        <p class="cta-action-word">EDUCATE</p>
+        <p class="cta-action-sub">below this post, and I&rsquo;ll send you the method, the code, and the per-study trace.</p>
+      </div>
+    </div>
+
+    <div class="linkedin-block">
+      <p class="linkedin-prompt">Follow along</p>
+      <p class="linkedin-handle">linkedin.com/in/<strong>baqarjafri</strong></p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- CARD 5 — Closing: explainer + reinforced CTA (final slide) -->
+  <!-- ============================================================ -->
+  <section class="card card-with-dark-tail" id="card-5">
+    <div>
+      <p class="kicker">For the curious</p>
+      <h2 style="margin-top: 8px;">A recipe is only as good<br>as its ingredients.</h2>
+
+      <div class="explainer-tight">
+        <p><strong>Meta-analysis</strong> pools many small studies into one number. The maths is real. The inputs are human.</p>
+        <p><strong>Get the inputs wrong</strong> &mdash; inflated samples, flipped signs, duplicates &mdash; and the &ldquo;large effect&rdquo; on higher-order thinking shrinks until its confidence interval crosses zero. We can no longer rule out no effect at all.</p>
+      </div>
+
+      <p class="closing-line">Not &ldquo;ChatGPT doesn&rsquo;t work.&rdquo; That question is still open. But the number that drove the conversation does not survive a check.</p>
+    </div>
+
+    <div class="hook-block-dark">
+      <p class="reinforce-lead">How did I find out<br>in 60 minutes?</p>
+      <div class="reinforce-cta">
+        <span class="reinforce-cta-prefix">Comment</span>
+        <span class="reinforce-cta-word">EDUCATE</span>
+      </div>
+      <p class="reinforce-sub">below this post. I&rsquo;ll send you the method, the code, and the per-study trace.</p>
+      <div class="reinforce-handle-block">
+        <span class="reinforce-handle-lab">Follow along</span>
+        <span class="reinforce-handle-url">linkedin.com/in/<strong>baqarjafri</strong></span>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,18 @@
+This project is dual-licensed.
+
+CODE — Everything inside `code/` and `infographic/build.py` is licensed
+under the Apache License 2.0. See LICENSE-CODE.
+
+WRITING & DATA — Everything else (READMEs, findings/, audit/, infographic
+source HTML/CSS/SVG, linkedin_post.md, repository documentation) is
+licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+See LICENSE-WRITING.
+
+Excerpts from primary research papers and from the retracted Wang & Fan
+(2025) manuscript are short quotations used for criticism and review under
+fair-dealing / fair-use (UK CDPA 1988 s.30; US 17 USC sec.107). Excerpt
+length is bounded by what is required to support the audit claim it
+accompanies.
+
+If you use this work, please cite the repository. A peer-reviewed paper
+is in preparation; once published, that citation will be preferred.
